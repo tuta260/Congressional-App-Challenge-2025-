@@ -1,0 +1,73 @@
+{
+  "expo": {
+    "name": "CoinCurious",
+    "slug": "nextcent",
+    "version": "3.0.1",
+    "scheme": "acme",
+    "orientation": "portrait",
+    "icon": "./src/app/assets/logo.png",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://n"
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#4f46e5",
+          "image": "./src/app/assets/logo.png",
+          "dark": {
+            "image": "./src/app/assets/logo.png",
+            "backgroundColor": "#4f46e5"
+          },
+          "imageWidth": 200,
+          "resizeMode": "contain"
+        }
+      ],
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static",
+            "podfileProperties": {
+              "use_modular_headers!": true
+            }
+          }
+        }
+      ]
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "buildNumber": "3.0.0",
+      "supportsTablet": true,
+      "bundleIdentifier": "com.nextcent.nextcents"
+    },
+    "android": {
+      "versionCode": 2,
+      "adaptiveIcon": {
+        "foregroundImage": "./src/app/assets/logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.nextcent.nextcents",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./src/app/assets/logo.png",
+      "output": "static"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "375c0a71-5919-4d74-b395-e1986a699ee4"
+      },
+      "router": {
+        "origin": "https://n"
+      }
+    },
+    "owner": "nextcent"
+  }
+}
